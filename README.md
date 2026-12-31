@@ -19,6 +19,7 @@ Hover near the notch for a short dwell to open the panel. Move away to collapse 
 You need an Apple Silicon Mac, macOS 14 or newer, and a working Swift toolchain (Xcode or Command Line Tools).
 
 ```sh
+chmod +x scripts/*.sh
 ./scripts/test-core.sh
 ./scripts/build.sh
 open "Build/Notch Desk.app"
