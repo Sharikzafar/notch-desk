@@ -1,0 +1,7 @@
+/Build/
+/QA/
+*.dmg
+*.app/
+.DS_Store
+*.xcuserstate
+*.xcuserdata/
